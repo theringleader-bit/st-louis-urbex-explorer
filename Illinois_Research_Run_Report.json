@@ -1,8 +1,17 @@
 {
-  "review_records": 27,
+  "review_records": 28,
   "new_search_leads": 0,
   "total_leads": 0,
-  "errors": [],
-  "updated_at_utc": "2026-12-09T23:58:58.311561+00:00",
+  "errors": [
+    {
+      "address": "837 PERSHING AVE",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "address": "846 N 76TH ST",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "updated_at_utc": "2026-12-11T02:21:38.168957+00:00",
   "note": "No current building status or vacancy is automatically verified."
 }

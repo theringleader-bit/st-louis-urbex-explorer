@@ -1,75 +1,19 @@
 {
-  "run_utc": "2026-12-09T23:58:57.983555+00:00",
+  "run_utc": "2026-12-11T02:21:37.173286+00:00",
   "town_counts": {
-    "EAST ST LOUIS": 0,
-    "E ST LOUIS": 0,
-    "EAST SAINT LOUIS": 0,
-    "WASHINGTON PARK": 0,
-    "BROOKLYN": 0,
-    "FAIRMONT CITY": 0,
-    "CAHOKIA": 0,
-    "CENTREVILLE": 0,
-    "ALORTON": 0,
-    "SAUGET": 0,
-    "BELLEVILLE": 0
+    "EAST ST LOUIS": 7,
+    "E ST LOUIS": 450,
+    "EAST SAINT LOUIS": 31774,
+    "WASHINGTON PARK": 390,
+    "BROOKLYN": 131,
+    "FAIRMONT CITY": 276,
+    "CAHOKIA": 7687,
+    "CENTREVILLE": 409,
+    "ALORTON": 274,
+    "SAUGET": 136,
+    "BELLEVILLE": 34229
   },
-  "unique_parcels": 0,
-  "errors": [
-    {
-      "town": "EAST ST LOUIS",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "E ST LOUIS",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "EAST SAINT LOUIS",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "WASHINGTON PARK",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "BROOKLYN",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "FAIRMONT CITY",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "CAHOKIA",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "CENTREVILLE",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "ALORTON",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "SAUGET",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "town": "BELLEVILLE",
-      "offset": 0,
-      "error": "HTTP Error 504: Gateway Time-out"
-    }
-  ],
+  "unique_parcels": 75760,
+  "errors": [],
   "note": "Parcel records only. No Illinois vacancy records verified or added to map."
 }
