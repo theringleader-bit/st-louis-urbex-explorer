@@ -2,12 +2,7 @@
   "review_records": 28,
   "new_search_leads": 0,
   "total_leads": 0,
-  "errors": [
-    {
-      "address": "571 N 24TH ST",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
-  "updated_at_utc": "2026-12-14T00:31:49.166504+00:00",
+  "errors": [],
+  "updated_at_utc": "2026-12-15T06:09:42.923420+00:00",
   "note": "No current building status or vacancy is automatically verified."
 }
