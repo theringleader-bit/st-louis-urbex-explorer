@@ -2,7 +2,12 @@
   "review_records": 28,
   "new_search_leads": 0,
   "total_leads": 0,
-  "errors": [],
-  "updated_at_utc": "2026-12-15T06:09:42.923420+00:00",
+  "errors": [
+    {
+      "address": "514 N 41ST ST",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "updated_at_utc": "2026-12-16T04:08:57.710244+00:00",
   "note": "No current building status or vacancy is automatically verified."
 }
