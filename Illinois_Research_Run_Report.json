@@ -2,7 +2,24 @@
   "review_records": 28,
   "new_search_leads": 0,
   "total_leads": 0,
-  "errors": [],
-  "updated_at_utc": "2026-12-16T19:18:25.794682+00:00",
+  "errors": [
+    {
+      "address": "635 N 76TH ST",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "address": "621 N 87TH ST",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "address": "837 PERSHING AVE",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "address": "1313 N 42ND ST",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "updated_at_utc": "2026-12-17T15:38:08.300257+00:00",
   "note": "No current building status or vacancy is automatically verified."
 }
