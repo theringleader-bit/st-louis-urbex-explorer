@@ -2,7 +2,120 @@
   "review_records": 28,
   "new_search_leads": 0,
   "total_leads": 0,
-  "errors": [],
-  "updated_at_utc": "2026-12-18T15:38:12.857820+00:00",
+  "errors": [
+    {
+      "address": "635 N 76TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "736 N 76TH ST",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "address": "6907 GLENWOOD AVE",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "621 N 87TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "707 N 84TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "618 N 82ND ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "527 N 41ST ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "514 N 41ST ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "514 N 41ST ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1744 BELMONT",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "544 N 22ND ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "501 N 23RD ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "571 N 24TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "571 N 25TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1510 N 44TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1533 N 44TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "726 N 16TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "837 PERSHING AVE",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "8109 CAROL DR",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1313 N 42ND ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1316 N 42ND ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1426 N 42ND ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "413 N 25TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1406 N 44TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1440 N 44TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1740 N 40TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "1867 N 42ND ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "address": "846 N 76TH ST",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "updated_at_utc": "2026-12-19T14:54:45.950444+00:00",
   "note": "No current building status or vacancy is automatically verified."
 }
